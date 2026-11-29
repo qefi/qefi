@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "login": "qefi",
+  "seed": "#B36CFF",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "wave",
+    "stats",
+    "socials",
+    "streak",
+    "about",
+    "stack",
+    "projects",
+    "buttons"
+  ],
+  "hidden": [
+    "socials",
+    "streak",
+    "about",
+    "stack",
+    "projects",
+    "buttons"
+  ],
+  "hero": {
+    "greeting": "Привет, я",
+    "name": "qefi",
+    "subtitle": "Вайбкодер,фулл-стак разработчик",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Земля"
+      },
+      {
+        "icon": "code",
+        "label": "Rust · Python"
+      }
+    ]
+  },
+  "about": {
+    "title": "Обо мне",
+    "items": []
+  },
+  "stack": {
+    "title": "",
+    "groups": []
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [],
+    "overrides": {},
+    "empty": "Модули хероку",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "Активность на GitHub",
+    "stars": "Звёзд получено",
+    "contributions": "Вкладов за год",
+    "repos": "Публичных репо",
+    "followers": "Подписчиков",
+    "calendar": "Последние 21 день",
+    "weekdays": "ВПВСЧПС",
+    "languages": "стэк",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Серия",
+    "current": "Текущая серия",
+    "longest": "Рекорд за год",
+    "days": "дн."
+  },
+  "socials": {
+    "items": [],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [],
+    "card": false
+  }
+}
