@@ -1,0 +1,239 @@
+{
+ "key": "21902fd0",
+ "stars": 17,
+ "contributions": 174,
+ "repos": 12,
+ "followers": 6,
+ "languages": [
+  [
+   "Smali",
+   123989724
+  ],
+  [
+   "Python",
+   770576
+  ],
+  [
+   "GLSL",
+   76938
+  ],
+  [
+   "JavaScript",
+   2394
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 29,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 9
+ },
+ "pins": [
+  {
+   "name": "herokumodules",
+   "url": "https://github.com/qefi/herokumodules",
+   "text": "Just modules for Heroku",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "remax",
+   "url": "https://github.com/qefi/remax",
+   "text": "🖤 reMAX – кроссплатформенный мод на мессенджер MAX, который убирает/отключает все опасные разрешения, трекеры, фоновую активность, автозапуск.",
+   "fork": false,
+   "stars": 16,
+   "language": "Smali",
+   "topics": []
+  },
+  {
+   "name": "open-antigravity-unlock",
+   "url": "https://github.com/qefi/open-antigravity-unlock",
+   "text": "🔑 Патчер Antigravity для снятия региональных ограничений 🔓",
+   "fork": true,
+   "stars": 4,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "whitemax",
+   "url": "https://github.com/qefi/whitemax",
+   "text": "Мод на мессенджер MAX, удаляющий опасные разрешения",
+   "fork": true,
+   "stars": 2,
+   "language": "Smali",
+   "topics": []
+  },
+  {
+   "name": "herokumodules",
+   "url": "https://github.com/qefi/herokumodules",
+   "text": "Just modules for Heroku",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "qefi",
+   "url": "https://github.com/qefi/qefi",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "exteraGram",
+   "url": "https://github.com/qefi/exteraGram",
+   "text": "Telegram client based on Android sources with new features",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "AyuGramDesktop",
+   "url": "https://github.com/qefi/AyuGramDesktop",
+   "text": "Desktop Telegram client with good customization and Ghost mode.",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "ExtremeRouter",
+   "url": "https://github.com/qefi/ExtremeRouter",
+   "text": "Enchant Version of 9Router. 304+ Providers (API-key, OAuth, free-tier, and 39 web-cookie providers), 6 combo strategies (fallback, round-robin, fusion, swarm, cascade, smart-routing) in One Hand",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "exDesktop",
+   "url": "https://github.com/qefi/exDesktop",
+   "text": "Unofficial Cross-Platform Desktop client with customization, channel feed and Python plugins.",
+   "fork": true,
+   "stars": 0,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "expressive-profile",
+   "url": "https://github.com/qefi/expressive-profile",
+   "text": "Material 3 Expressive profile README generator for GitHub with daily auto-updates",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "exteraless",
+   "url": "https://github.com/qefi/exteraless",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "LZTmarket-TikTok-autoreg",
+   "url": "https://github.com/qefi/LZTmarket-TikTok-autoreg",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  }
+ ]
+}
