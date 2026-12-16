@@ -1,8 +1,8 @@
 {
- "key": "d364ea93",
+ "key": "323ef30d",
  "stars": 17,
- "contributions": 176,
- "repos": 13,
+ "contributions": 175,
+ "repos": 12,
  "followers": 6,
  "languages": [
   [
@@ -109,18 +109,22 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 0,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 9
  },
  "pins": [
@@ -169,15 +173,6 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "larp",
-   "url": "https://github.com/qefi/larp",
-   "text": "LarpCity main repository.",
-   "fork": true,
-   "stars": 0,
-   "language": "HLSL",
    "topics": []
   },
   {
