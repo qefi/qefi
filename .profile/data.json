@@ -1,5 +1,5 @@
 {
- "key": "fdfce24e",
+ "key": "c9bad18f",
  "stars": 17,
  "contributions": 175,
  "repos": 12,
@@ -121,9 +121,13 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
