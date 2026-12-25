@@ -1,9 +1,9 @@
 {
- "key": "bee72744",
- "stars": 17,
+ "key": "1cdc5ccf",
+ "stars": 18,
  "contributions": 159,
  "repos": 14,
- "followers": 6,
+ "followers": 7,
  "languages": [
   [
    "Smali",
@@ -141,7 +141,7 @@
    "url": "https://github.com/qefi/herokumodules",
    "text": "Just modules for Heroku",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
   }
@@ -166,6 +166,15 @@
    "topics": []
   },
   {
+   "name": "herokumodules",
+   "url": "https://github.com/qefi/herokumodules",
+   "text": "Just modules for Heroku",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "whitemax",
    "url": "https://github.com/qefi/whitemax",
    "text": "Мод на мессенджер MAX, удаляющий опасные разрешения",
@@ -175,20 +184,11 @@
    "topics": []
   },
   {
-   "name": "herokumodules",
-   "url": "https://github.com/qefi/herokumodules",
-   "text": "Just modules for Heroku",
-   "fork": false,
-   "stars": 1,
-   "language": "Python",
-   "topics": []
-  },
-  {
    "name": "tiktok-octo",
    "url": "https://github.com/qefi/tiktok-octo",
    "text": "TikTok Octo — неофициальный десктоп-клиент TikTok на Electron: официальный сайт в нативном окне. • Unofficial TikTok desktop shell for Linux, Windows & macOS — the real site in a native window.",
    "fork": true,
-   "stars": 0,
+   "stars": 1,
    "language": "JavaScript",
    "topics": []
   },
