@@ -1,6 +1,6 @@
 {
- "key": "8ebeb3ef",
- "stars": 18,
+ "key": "f49c784f",
+ "stars": 19,
  "contributions": 159,
  "repos": 14,
  "followers": 7,
@@ -156,7 +156,7 @@
    "url": "https://github.com/qefi/remax",
    "text": "🖤 reMAX – кроссплатформенный мод на мессенджер MAX, который убирает/отключает все опасные разрешения, трекеры, фоновую активность, автозапуск.",
    "fork": false,
-   "stars": 16,
+   "stars": 17,
    "language": "Smali",
    "topics": []
   },
